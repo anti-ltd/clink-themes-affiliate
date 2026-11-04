@@ -15,7 +15,7 @@ Themes change the keyboard's colours, materials, type treatment, and gradients. 
 <!-- theme-gallery:start -->
 ## Included themes
 
-15 keyboard themes. Select a name to open its theme file, or a preview to see it at full size.
+16 keyboard themes. Select a name to open its theme file, or a preview to see it at full size.
 
 ### Solid
 
@@ -56,6 +56,8 @@ Themes change the keyboard's colours, materials, type treatment, and gradients. 
 
 
 [Nico](Themes/nico.clinktheme) adds a Neowriter theme with paired light and dark appearances, available on iOS and Android.
+
+[Toka](Themes/toka.clinktheme) is available on iOS and Android.
 
 The complete collection is published under [`Themes/`](Themes). The generated [`manifest.json`](manifest.json) describes every release asset.
 
