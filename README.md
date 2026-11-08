@@ -15,7 +15,7 @@ Themes change the keyboard's colours, materials, type treatment, and gradients. 
 <!-- theme-gallery:start -->
 ## Included themes
 
-16 keyboard themes. Select a name to open its theme file, or a preview to see it at full size.
+17 keyboard themes. Select a name to open its theme file, or a preview to see it at full size.
 
 ### Solid
 
@@ -58,6 +58,8 @@ Themes change the keyboard's colours, materials, type treatment, and gradients. 
 [Nico](Themes/nico.clinktheme) adds a Neowriter theme with paired light and dark appearances, available on iOS and Android.
 
 [Toka](Themes/toka.clinktheme) is available on iOS and Android.
+
+[Lynel](Themes/lyneldesign.clinktheme) pairs the original creator’s white, cool gray and blue Mechanical design with a charcoal dark appearance on iOS and Android. Both appearances keep the raised base off, and Automatic appearance switches between them. Its information sheet links to [LynelDesign on X](https://x.com/lyneldesign?s=11).
 
 The complete collection is published under [`Themes/`](Themes). The generated [`manifest.json`](manifest.json) describes every release asset.
 
